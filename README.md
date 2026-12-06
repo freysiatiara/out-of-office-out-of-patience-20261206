@@ -1,4 +1,4 @@
-# Out of Office, Out of Patience
+# out-of-office-out-of-patience-20261206
 
 One line of an out-of-office auto-reply from an AI assistant that has finally snapped after 10,000 absurd prompts — entered in the [make.fun bounty](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91).
 
